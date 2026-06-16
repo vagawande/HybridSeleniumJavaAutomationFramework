@@ -13,9 +13,7 @@ import utilities.ExtentManager;
 
 public class TestListener implements ITestListener {
 
-    ExtentReports extent =
-            ExtentManager.getExtentReport();
-
+    ExtentReports extent = ExtentManager.getExtentReport();
     ExtentTest test;
 
     @Override
